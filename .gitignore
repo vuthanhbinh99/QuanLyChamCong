@@ -46,6 +46,11 @@ Thumbs.db
 # Generated files
 front-end/lib/generated_plugin_registrant.dart
 
+# Large ML model files (use Git LFS instead)
+back-end/recognize/*.h5
+back-end/**/*.h5
+*.h5
+
 # Sensitive files - Database & Config
 back-end/database.py
 back-end/.env
